@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T22:03:42.243475",
+  "last_updated": "2026-12-01T05:35:40.062019",
   "active_members_rule": "RC Membership Start Date <= today and RC Membership End Date >= today",
   "isa_expiration_used_as_filter": false,
   "past_members_rule": "last_rc_end_date < today and not active",
