@@ -12,8 +12,8 @@
 Source: Juan Carlos Castillo</description>
       <guid isPermaLink="false">sub-20261020-084253</guid>
       <pubDate>Tue, 20 Oct 2026 09:00:00 +0000</pubDate>
-      <category>news</category>
       <category>other</category>
+      <category>news</category>
     </item>
     <item>
       <title>Towards Reflexive and Context-Sensitive Research in Personality and Social Psychology</title>
@@ -25,9 +25,9 @@ Source: Frontiers in Psychology</description>
       <pubDate>Wed, 24 Jun 2026 09:00:00 +0000</pubDate>
       <category>publication</category>
       <category>methods</category>
-      <category>research</category>
-      <category>global</category>
       <category>call</category>
+      <category>global</category>
+      <category>research</category>
     </item>
     <item>
       <title>Cyberpsychology and Social Dynamics in the Connected World</title>
@@ -38,10 +38,10 @@ Source: Frontiers in Psychology</description>
       <guid isPermaLink="false">sub-20260623-144007</guid>
       <pubDate>Tue, 23 Jun 2026 09:00:00 +0000</pubDate>
       <category>publication</category>
+      <category>call</category>
+      <category>global</category>
       <category>digital_society</category>
       <category>research</category>
-      <category>global</category>
-      <category>call</category>
     </item>
     <item>
       <title>SPSP 2027 Annual Convention Call for Submissions</title>
@@ -51,14 +51,14 @@ Source: Frontiers in Psychology</description>
 Source: Society for Personality and Social Psychology</description>
       <guid isPermaLink="false">sub-20260620-023627</guid>
       <pubDate>Sat, 20 Jun 2026 09:00:00 +0000</pubDate>
-      <category>early career</category>
-      <category>student opportunity</category>
-      <category>network</category>
-      <category>research</category>
-      <category>global</category>
-      <category>social_psychology</category>
       <category>conference</category>
+      <category>early career</category>
       <category>call</category>
+      <category>network</category>
+      <category>global</category>
+      <category>research</category>
+      <category>student opportunity</category>
+      <category>social_psychology</category>
     </item>
     <item>
       <title>Call for Papers: Special Issue on Social Status</title>
@@ -70,9 +70,9 @@ Source: Social Psychology Quarterly / American Sociological Association</descrip
       <pubDate>Sat, 20 Jun 2026 09:00:00 +0000</pubDate>
       <category>publication</category>
       <category>early career</category>
+      <category>call</category>
       <category>research</category>
       <category>social_psychology</category>
-      <category>call</category>
     </item>
     <item>
       <title>Call for Papers: The Social Psychology of Third Parties in Intergroup Conflicts</title>
@@ -82,11 +82,11 @@ Source: Social Psychology Quarterly / American Sociological Association</descrip
 Source: Social Psychology / European Association of Social Psychology</description>
       <guid isPermaLink="false">sub-20260620-233219</guid>
       <pubDate>Sat, 20 Jun 2026 09:00:00 +0000</pubDate>
-      <category>research</category>
-      <category>global</category>
-      <category>social_psychology</category>
       <category>conference</category>
       <category>call</category>
+      <category>global</category>
+      <category>research</category>
+      <category>social_psychology</category>
     </item>
     <item>
       <title>Call for Papers: Anti-LGBTQ+ Policies Worldwide</title>
@@ -97,8 +97,8 @@ Source: Journal of Community and Applied Social Psychology / European Associatio
       <guid isPermaLink="false">sub-20260620-233430</guid>
       <pubDate>Sat, 20 Jun 2026 09:00:00 +0000</pubDate>
       <category>call</category>
-      <category>research</category>
       <category>global</category>
+      <category>research</category>
       <category>inequality</category>
     </item>
     <item>
@@ -109,11 +109,11 @@ Source: Journal of Community and Applied Social Psychology / European Associatio
 Source: European Association of Social Psychology / Université Grenoble Alpes</description>
       <guid isPermaLink="false">sub-20260620-233622</guid>
       <pubDate>Sat, 20 Jun 2026 09:00:00 +0000</pubDate>
-      <category>event</category>
-      <category>research</category>
-      <category>global</category>
       <category>conference</category>
+      <category>event</category>
       <category>call</category>
+      <category>global</category>
+      <category>research</category>
       <category>social_psychology</category>
     </item>
     <item>
@@ -125,11 +125,11 @@ Source: Social Influence / Taylor &amp; Francis / European Association of Social
       <guid isPermaLink="false">sub-20260620-233810</guid>
       <pubDate>Sat, 20 Jun 2026 09:00:00 +0000</pubDate>
       <category>publication</category>
-      <category>research</category>
-      <category>global</category>
-      <category>social_psychology</category>
       <category>open access</category>
       <category>call</category>
+      <category>global</category>
+      <category>research</category>
+      <category>social_psychology</category>
     </item>
   </channel>
 </rss>
